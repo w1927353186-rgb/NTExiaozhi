@@ -1,0 +1,4 @@
+PASS
+All 313 compressed bands verified. Breath, eyes and tail independent. Both paws fixed.
+Live idle: 35 redraws, lid stages [0, 1, 2, 3, 5], stable hit and window bounds.
+Interruption and return to idle passed for drag, all menu selections and double-click fall.

@@ -1,0 +1,6 @@
+PASS
+Read-only connection, isolated scope, unknown values and locked database OK
+Initial true, on -> off while idle: closed and released resources in 162 ms
+Initial false, on -> off while spin: closed and released resources in 174 ms
+Initial true, on -> off while drag: closed and released resources in 168 ms
+Initial true, on -> off while fall: closed and released resources in 176 ms

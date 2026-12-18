@@ -1,0 +1,3 @@
+PASS
+initial=True: host start, on/off/on, duplicate ON, busy/unknown state and app relaunch passed
+initial=False: host start, on/off/on, duplicate ON, busy/unknown state and app relaunch passed

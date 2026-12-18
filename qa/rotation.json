@@ -1,0 +1,1163 @@
+{
+  "frames": [
+    {
+      "degrees": 0,
+      "left": 53,
+      "right": 402,
+      "top": 18,
+      "bottom": 554,
+      "count": 95869
+    },
+    {
+      "degrees": 2.5,
+      "left": 56,
+      "right": 403,
+      "top": 18,
+      "bottom": 554,
+      "count": 95892
+    },
+    {
+      "degrees": 5,
+      "left": 60,
+      "right": 404,
+      "top": 18,
+      "bottom": 554,
+      "count": 95928
+    },
+    {
+      "degrees": 7.5,
+      "left": 64,
+      "right": 405,
+      "top": 18,
+      "bottom": 554,
+      "count": 95975
+    },
+    {
+      "degrees": 10,
+      "left": 68,
+      "right": 406,
+      "top": 18,
+      "bottom": 554,
+      "count": 96023
+    },
+    {
+      "degrees": 12.5,
+      "left": 72,
+      "right": 406,
+      "top": 18,
+      "bottom": 554,
+      "count": 95917
+    },
+    {
+      "degrees": 15,
+      "left": 77,
+      "right": 406,
+      "top": 18,
+      "bottom": 554,
+      "count": 95681
+    },
+    {
+      "degrees": 17.5,
+      "left": 82,
+      "right": 406,
+      "top": 18,
+      "bottom": 554,
+      "count": 95541
+    },
+    {
+      "degrees": 20,
+      "left": 87,
+      "right": 405,
+      "top": 18,
+      "bottom": 554,
+      "count": 95413
+    },
+    {
+      "degrees": 22.5,
+      "left": 92,
+      "right": 404,
+      "top": 18,
+      "bottom": 554,
+      "count": 95222
+    },
+    {
+      "degrees": 25,
+      "left": 98,
+      "right": 403,
+      "top": 18,
+      "bottom": 554,
+      "count": 94956
+    },
+    {
+      "degrees": 27.5,
+      "left": 104,
+      "right": 401,
+      "top": 18,
+      "bottom": 554,
+      "count": 94582
+    },
+    {
+      "degrees": 30,
+      "left": 107,
+      "right": 400,
+      "top": 18,
+      "bottom": 554,
+      "count": 94302
+    },
+    {
+      "degrees": 32.5,
+      "left": 109,
+      "right": 398,
+      "top": 18,
+      "bottom": 554,
+      "count": 93804
+    },
+    {
+      "degrees": 35,
+      "left": 112,
+      "right": 395,
+      "top": 18,
+      "bottom": 554,
+      "count": 93213
+    },
+    {
+      "degrees": 37.5,
+      "left": 115,
+      "right": 393,
+      "top": 18,
+      "bottom": 554,
+      "count": 92551
+    },
+    {
+      "degrees": 40,
+      "left": 118,
+      "right": 391,
+      "top": 18,
+      "bottom": 554,
+      "count": 91912
+    },
+    {
+      "degrees": 42.5,
+      "left": 122,
+      "right": 394,
+      "top": 18,
+      "bottom": 554,
+      "count": 91296
+    },
+    {
+      "degrees": 45,
+      "left": 126,
+      "right": 396,
+      "top": 18,
+      "bottom": 554,
+      "count": 90771
+    },
+    {
+      "degrees": 47.5,
+      "left": 127,
+      "right": 399,
+      "top": 18,
+      "bottom": 554,
+      "count": 90197
+    },
+    {
+      "degrees": 50,
+      "left": 127,
+      "right": 401,
+      "top": 18,
+      "bottom": 554,
+      "count": 89658
+    },
+    {
+      "degrees": 52.5,
+      "left": 127,
+      "right": 403,
+      "top": 18,
+      "bottom": 554,
+      "count": 89123
+    },
+    {
+      "degrees": 55,
+      "left": 128,
+      "right": 405,
+      "top": 18,
+      "bottom": 554,
+      "count": 88729
+    },
+    {
+      "degrees": 57.5,
+      "left": 128,
+      "right": 406,
+      "top": 18,
+      "bottom": 554,
+      "count": 88437
+    },
+    {
+      "degrees": 60,
+      "left": 129,
+      "right": 407,
+      "top": 18,
+      "bottom": 554,
+      "count": 88190
+    },
+    {
+      "degrees": 62.5,
+      "left": 130,
+      "right": 408,
+      "top": 18,
+      "bottom": 554,
+      "count": 87827
+    },
+    {
+      "degrees": 65,
+      "left": 132,
+      "right": 408,
+      "top": 18,
+      "bottom": 554,
+      "count": 87393
+    },
+    {
+      "degrees": 67.5,
+      "left": 133,
+      "right": 409,
+      "top": 18,
+      "bottom": 554,
+      "count": 87025
+    },
+    {
+      "degrees": 70,
+      "left": 135,
+      "right": 408,
+      "top": 18,
+      "bottom": 554,
+      "count": 86626
+    },
+    {
+      "degrees": 72.5,
+      "left": 137,
+      "right": 408,
+      "top": 18,
+      "bottom": 554,
+      "count": 86142
+    },
+    {
+      "degrees": 75,
+      "left": 139,
+      "right": 408,
+      "top": 18,
+      "bottom": 554,
+      "count": 85615
+    },
+    {
+      "degrees": 77.5,
+      "left": 141,
+      "right": 407,
+      "top": 18,
+      "bottom": 554,
+      "count": 85134
+    },
+    {
+      "degrees": 80,
+      "left": 144,
+      "right": 406,
+      "top": 18,
+      "bottom": 554,
+      "count": 84636
+    },
+    {
+      "degrees": 82.5,
+      "left": 147,
+      "right": 411,
+      "top": 18,
+      "bottom": 554,
+      "count": 84053
+    },
+    {
+      "degrees": 85,
+      "left": 149,
+      "right": 416,
+      "top": 18,
+      "bottom": 554,
+      "count": 83315
+    },
+    {
+      "degrees": 87.5,
+      "left": 151,
+      "right": 421,
+      "top": 18,
+      "bottom": 554,
+      "count": 82660
+    },
+    {
+      "degrees": 90,
+      "left": 151,
+      "right": 426,
+      "top": 18,
+      "bottom": 554,
+      "count": 81923
+    },
+    {
+      "degrees": 92.5,
+      "left": 151,
+      "right": 430,
+      "top": 18,
+      "bottom": 554,
+      "count": 82100
+    },
+    {
+      "degrees": 95,
+      "left": 151,
+      "right": 434,
+      "top": 18,
+      "bottom": 554,
+      "count": 82323
+    },
+    {
+      "degrees": 97.5,
+      "left": 152,
+      "right": 438,
+      "top": 18,
+      "bottom": 554,
+      "count": 82857
+    },
+    {
+      "degrees": 100,
+      "left": 151,
+      "right": 443,
+      "top": 18,
+      "bottom": 554,
+      "count": 83457
+    },
+    {
+      "degrees": 102.5,
+      "left": 150,
+      "right": 446,
+      "top": 18,
+      "bottom": 554,
+      "count": 84360
+    },
+    {
+      "degrees": 105,
+      "left": 149,
+      "right": 450,
+      "top": 18,
+      "bottom": 554,
+      "count": 85240
+    },
+    {
+      "degrees": 107.5,
+      "left": 148,
+      "right": 453,
+      "top": 18,
+      "bottom": 554,
+      "count": 86106
+    },
+    {
+      "degrees": 110,
+      "left": 147,
+      "right": 457,
+      "top": 18,
+      "bottom": 554,
+      "count": 86974
+    },
+    {
+      "degrees": 112.5,
+      "left": 146,
+      "right": 460,
+      "top": 18,
+      "bottom": 554,
+      "count": 87652
+    },
+    {
+      "degrees": 115,
+      "left": 145,
+      "right": 463,
+      "top": 18,
+      "bottom": 554,
+      "count": 88255
+    },
+    {
+      "degrees": 117.5,
+      "left": 145,
+      "right": 466,
+      "top": 18,
+      "bottom": 554,
+      "count": 88839
+    },
+    {
+      "degrees": 120,
+      "left": 145,
+      "right": 468,
+      "top": 18,
+      "bottom": 554,
+      "count": 89503
+    },
+    {
+      "degrees": 122.5,
+      "left": 145,
+      "right": 471,
+      "top": 18,
+      "bottom": 554,
+      "count": 89889
+    },
+    {
+      "degrees": 125,
+      "left": 145,
+      "right": 473,
+      "top": 18,
+      "bottom": 554,
+      "count": 90167
+    },
+    {
+      "degrees": 127.5,
+      "left": 145,
+      "right": 474,
+      "top": 18,
+      "bottom": 554,
+      "count": 90384
+    },
+    {
+      "degrees": 130,
+      "left": 146,
+      "right": 476,
+      "top": 18,
+      "bottom": 554,
+      "count": 90695
+    },
+    {
+      "degrees": 132.5,
+      "left": 146,
+      "right": 477,
+      "top": 18,
+      "bottom": 554,
+      "count": 90984
+    },
+    {
+      "degrees": 135,
+      "left": 147,
+      "right": 478,
+      "top": 18,
+      "bottom": 554,
+      "count": 91256
+    },
+    {
+      "degrees": 137.5,
+      "left": 145,
+      "right": 479,
+      "top": 18,
+      "bottom": 554,
+      "count": 91609
+    },
+    {
+      "degrees": 140,
+      "left": 144,
+      "right": 479,
+      "top": 18,
+      "bottom": 554,
+      "count": 91942
+    },
+    {
+      "degrees": 142.5,
+      "left": 143,
+      "right": 479,
+      "top": 18,
+      "bottom": 554,
+      "count": 92314
+    },
+    {
+      "degrees": 145,
+      "left": 142,
+      "right": 480,
+      "top": 18,
+      "bottom": 554,
+      "count": 92568
+    },
+    {
+      "degrees": 147.5,
+      "left": 138,
+      "right": 480,
+      "top": 18,
+      "bottom": 554,
+      "count": 92858
+    },
+    {
+      "degrees": 150,
+      "left": 136,
+      "right": 480,
+      "top": 18,
+      "bottom": 554,
+      "count": 93187
+    },
+    {
+      "degrees": 152.5,
+      "left": 133,
+      "right": 479,
+      "top": 18,
+      "bottom": 554,
+      "count": 93472
+    },
+    {
+      "degrees": 155,
+      "left": 130,
+      "right": 479,
+      "top": 18,
+      "bottom": 554,
+      "count": 93864
+    },
+    {
+      "degrees": 157.5,
+      "left": 127,
+      "right": 478,
+      "top": 18,
+      "bottom": 554,
+      "count": 94357
+    },
+    {
+      "degrees": 160,
+      "left": 124,
+      "right": 477,
+      "top": 18,
+      "bottom": 554,
+      "count": 94824
+    },
+    {
+      "degrees": 162.5,
+      "left": 121,
+      "right": 475,
+      "top": 18,
+      "bottom": 554,
+      "count": 95242
+    },
+    {
+      "degrees": 165,
+      "left": 119,
+      "right": 474,
+      "top": 18,
+      "bottom": 554,
+      "count": 95456
+    },
+    {
+      "degrees": 167.5,
+      "left": 117,
+      "right": 472,
+      "top": 18,
+      "bottom": 554,
+      "count": 95607
+    },
+    {
+      "degrees": 170,
+      "left": 115,
+      "right": 470,
+      "top": 18,
+      "bottom": 554,
+      "count": 95728
+    },
+    {
+      "degrees": 172.5,
+      "left": 114,
+      "right": 467,
+      "top": 18,
+      "bottom": 554,
+      "count": 95758
+    },
+    {
+      "degrees": 175,
+      "left": 112,
+      "right": 465,
+      "top": 18,
+      "bottom": 554,
+      "count": 95801
+    },
+    {
+      "degrees": 177.5,
+      "left": 111,
+      "right": 462,
+      "top": 18,
+      "bottom": 554,
+      "count": 95870
+    },
+    {
+      "degrees": 180,
+      "left": 109,
+      "right": 458,
+      "top": 18,
+      "bottom": 554,
+      "count": 95886
+    },
+    {
+      "degrees": 182.5,
+      "left": 108,
+      "right": 455,
+      "top": 18,
+      "bottom": 554,
+      "count": 95922
+    },
+    {
+      "degrees": 185,
+      "left": 106,
+      "right": 451,
+      "top": 18,
+      "bottom": 554,
+      "count": 95946
+    },
+    {
+      "degrees": 187.5,
+      "left": 106,
+      "right": 447,
+      "top": 18,
+      "bottom": 554,
+      "count": 96022
+    },
+    {
+      "degrees": 190,
+      "left": 105,
+      "right": 443,
+      "top": 18,
+      "bottom": 554,
+      "count": 96046
+    },
+    {
+      "degrees": 192.5,
+      "left": 105,
+      "right": 439,
+      "top": 18,
+      "bottom": 554,
+      "count": 95946
+    },
+    {
+      "degrees": 195,
+      "left": 105,
+      "right": 434,
+      "top": 18,
+      "bottom": 554,
+      "count": 95731
+    },
+    {
+      "degrees": 197.5,
+      "left": 106,
+      "right": 429,
+      "top": 18,
+      "bottom": 554,
+      "count": 95569
+    },
+    {
+      "degrees": 200,
+      "left": 106,
+      "right": 424,
+      "top": 18,
+      "bottom": 554,
+      "count": 95455
+    },
+    {
+      "degrees": 202.5,
+      "left": 107,
+      "right": 419,
+      "top": 18,
+      "bottom": 554,
+      "count": 95261
+    },
+    {
+      "degrees": 205,
+      "left": 108,
+      "right": 413,
+      "top": 18,
+      "bottom": 554,
+      "count": 94989
+    },
+    {
+      "degrees": 207.5,
+      "left": 109,
+      "right": 407,
+      "top": 18,
+      "bottom": 554,
+      "count": 94612
+    },
+    {
+      "degrees": 210,
+      "left": 112,
+      "right": 404,
+      "top": 18,
+      "bottom": 554,
+      "count": 94323
+    },
+    {
+      "degrees": 212.5,
+      "left": 114,
+      "right": 402,
+      "top": 18,
+      "bottom": 554,
+      "count": 93809
+    },
+    {
+      "degrees": 215,
+      "left": 115,
+      "right": 399,
+      "top": 18,
+      "bottom": 554,
+      "count": 93213
+    },
+    {
+      "degrees": 217.5,
+      "left": 118,
+      "right": 396,
+      "top": 18,
+      "bottom": 554,
+      "count": 92540
+    },
+    {
+      "degrees": 220,
+      "left": 120,
+      "right": 393,
+      "top": 18,
+      "bottom": 554,
+      "count": 91874
+    },
+    {
+      "degrees": 222.5,
+      "left": 117,
+      "right": 389,
+      "top": 18,
+      "bottom": 554,
+      "count": 91262
+    },
+    {
+      "degrees": 225,
+      "left": 115,
+      "right": 386,
+      "top": 18,
+      "bottom": 554,
+      "count": 90777
+    },
+    {
+      "degrees": 227.5,
+      "left": 112,
+      "right": 384,
+      "top": 18,
+      "bottom": 554,
+      "count": 90212
+    },
+    {
+      "degrees": 230,
+      "left": 110,
+      "right": 384,
+      "top": 18,
+      "bottom": 554,
+      "count": 89644
+    },
+    {
+      "degrees": 232.5,
+      "left": 108,
+      "right": 384,
+      "top": 18,
+      "bottom": 554,
+      "count": 89124
+    },
+    {
+      "degrees": 235,
+      "left": 106,
+      "right": 383,
+      "top": 18,
+      "bottom": 554,
+      "count": 88743
+    },
+    {
+      "degrees": 237.5,
+      "left": 105,
+      "right": 383,
+      "top": 18,
+      "bottom": 554,
+      "count": 88456
+    },
+    {
+      "degrees": 240,
+      "left": 104,
+      "right": 382,
+      "top": 18,
+      "bottom": 554,
+      "count": 88179
+    },
+    {
+      "degrees": 242.5,
+      "left": 103,
+      "right": 381,
+      "top": 18,
+      "bottom": 554,
+      "count": 87839
+    },
+    {
+      "degrees": 245,
+      "left": 103,
+      "right": 379,
+      "top": 18,
+      "bottom": 554,
+      "count": 87414
+    },
+    {
+      "degrees": 247.5,
+      "left": 102,
+      "right": 378,
+      "top": 18,
+      "bottom": 554,
+      "count": 87028
+    },
+    {
+      "degrees": 250,
+      "left": 103,
+      "right": 376,
+      "top": 18,
+      "bottom": 554,
+      "count": 86643
+    },
+    {
+      "degrees": 252.5,
+      "left": 103,
+      "right": 374,
+      "top": 18,
+      "bottom": 554,
+      "count": 86145
+    },
+    {
+      "degrees": 255,
+      "left": 103,
+      "right": 372,
+      "top": 18,
+      "bottom": 554,
+      "count": 85609
+    },
+    {
+      "degrees": 257.5,
+      "left": 104,
+      "right": 370,
+      "top": 18,
+      "bottom": 554,
+      "count": 85119
+    },
+    {
+      "degrees": 260,
+      "left": 105,
+      "right": 367,
+      "top": 18,
+      "bottom": 554,
+      "count": 84631
+    },
+    {
+      "degrees": 262.5,
+      "left": 100,
+      "right": 364,
+      "top": 18,
+      "bottom": 554,
+      "count": 84029
+    },
+    {
+      "degrees": 265,
+      "left": 95,
+      "right": 362,
+      "top": 18,
+      "bottom": 554,
+      "count": 83287
+    },
+    {
+      "degrees": 267.5,
+      "left": 90,
+      "right": 360,
+      "top": 18,
+      "bottom": 554,
+      "count": 82609
+    },
+    {
+      "degrees": 270,
+      "left": 85,
+      "right": 360,
+      "top": 18,
+      "bottom": 554,
+      "count": 81912
+    },
+    {
+      "degrees": 272.5,
+      "left": 81,
+      "right": 360,
+      "top": 18,
+      "bottom": 554,
+      "count": 82114
+    },
+    {
+      "degrees": 275,
+      "left": 77,
+      "right": 360,
+      "top": 18,
+      "bottom": 554,
+      "count": 82339
+    },
+    {
+      "degrees": 277.5,
+      "left": 72,
+      "right": 359,
+      "top": 18,
+      "bottom": 554,
+      "count": 82847
+    },
+    {
+      "degrees": 280,
+      "left": 68,
+      "right": 359,
+      "top": 18,
+      "bottom": 554,
+      "count": 83453
+    },
+    {
+      "degrees": 282.5,
+      "left": 65,
+      "right": 361,
+      "top": 18,
+      "bottom": 554,
+      "count": 84355
+    },
+    {
+      "degrees": 285,
+      "left": 61,
+      "right": 362,
+      "top": 18,
+      "bottom": 554,
+      "count": 85218
+    },
+    {
+      "degrees": 287.5,
+      "left": 58,
+      "right": 363,
+      "top": 18,
+      "bottom": 554,
+      "count": 86090
+    },
+    {
+      "degrees": 290,
+      "left": 54,
+      "right": 364,
+      "top": 18,
+      "bottom": 554,
+      "count": 86927
+    },
+    {
+      "degrees": 292.5,
+      "left": 51,
+      "right": 365,
+      "top": 18,
+      "bottom": 554,
+      "count": 87613
+    },
+    {
+      "degrees": 295,
+      "left": 48,
+      "right": 366,
+      "top": 18,
+      "bottom": 554,
+      "count": 88213
+    },
+    {
+      "degrees": 297.5,
+      "left": 45,
+      "right": 366,
+      "top": 18,
+      "bottom": 554,
+      "count": 88778
+    },
+    {
+      "degrees": 300,
+      "left": 43,
+      "right": 366,
+      "top": 18,
+      "bottom": 554,
+      "count": 89472
+    },
+    {
+      "degrees": 302.5,
+      "left": 40,
+      "right": 366,
+      "top": 18,
+      "bottom": 554,
+      "count": 89866
+    },
+    {
+      "degrees": 305,
+      "left": 38,
+      "right": 366,
+      "top": 18,
+      "bottom": 554,
+      "count": 90141
+    },
+    {
+      "degrees": 307.5,
+      "left": 37,
+      "right": 366,
+      "top": 18,
+      "bottom": 554,
+      "count": 90384
+    },
+    {
+      "degrees": 310,
+      "left": 35,
+      "right": 365,
+      "top": 18,
+      "bottom": 554,
+      "count": 90701
+    },
+    {
+      "degrees": 312.5,
+      "left": 34,
+      "right": 365,
+      "top": 18,
+      "bottom": 554,
+      "count": 90980
+    },
+    {
+      "degrees": 315,
+      "left": 33,
+      "right": 365,
+      "top": 18,
+      "bottom": 554,
+      "count": 91282
+    },
+    {
+      "degrees": 317.5,
+      "left": 32,
+      "right": 366,
+      "top": 18,
+      "bottom": 554,
+      "count": 91666
+    },
+    {
+      "degrees": 320,
+      "left": 32,
+      "right": 367,
+      "top": 18,
+      "bottom": 554,
+      "count": 91997
+    },
+    {
+      "degrees": 322.5,
+      "left": 32,
+      "right": 368,
+      "top": 18,
+      "bottom": 554,
+      "count": 92325
+    },
+    {
+      "degrees": 325,
+      "left": 31,
+      "right": 369,
+      "top": 18,
+      "bottom": 554,
+      "count": 92580
+    },
+    {
+      "degrees": 327.5,
+      "left": 31,
+      "right": 372,
+      "top": 18,
+      "bottom": 554,
+      "count": 92864
+    },
+    {
+      "degrees": 330,
+      "left": 31,
+      "right": 375,
+      "top": 18,
+      "bottom": 554,
+      "count": 93181
+    },
+    {
+      "degrees": 332.5,
+      "left": 32,
+      "right": 378,
+      "top": 18,
+      "bottom": 554,
+      "count": 93460
+    },
+    {
+      "degrees": 335,
+      "left": 32,
+      "right": 381,
+      "top": 18,
+      "bottom": 554,
+      "count": 93852
+    },
+    {
+      "degrees": 337.5,
+      "left": 33,
+      "right": 384,
+      "top": 18,
+      "bottom": 554,
+      "count": 94358
+    },
+    {
+      "degrees": 340,
+      "left": 34,
+      "right": 387,
+      "top": 18,
+      "bottom": 554,
+      "count": 94824
+    },
+    {
+      "degrees": 342.5,
+      "left": 36,
+      "right": 390,
+      "top": 18,
+      "bottom": 554,
+      "count": 95245
+    },
+    {
+      "degrees": 345,
+      "left": 37,
+      "right": 392,
+      "top": 18,
+      "bottom": 554,
+      "count": 95458
+    },
+    {
+      "degrees": 347.5,
+      "left": 39,
+      "right": 394,
+      "top": 18,
+      "bottom": 554,
+      "count": 95602
+    },
+    {
+      "degrees": 350,
+      "left": 41,
+      "right": 396,
+      "top": 18,
+      "bottom": 554,
+      "count": 95727
+    },
+    {
+      "degrees": 352.5,
+      "left": 44,
+      "right": 397,
+      "top": 18,
+      "bottom": 554,
+      "count": 95760
+    },
+    {
+      "degrees": 355,
+      "left": 46,
+      "right": 399,
+      "top": 18,
+      "bottom": 554,
+      "count": 95794
+    },
+    {
+      "degrees": 357.5,
+      "left": 49,
+      "right": 400,
+      "top": 18,
+      "bottom": 554,
+      "count": 95839
+    }
+  ],
+  "render360Vs0": {
+    "changedPixels": 101,
+    "maxDifference": 13
+  },
+  "playbackEndsAt": 0,
+  "projection": "orthographic",
+  "pitch": 0
+}

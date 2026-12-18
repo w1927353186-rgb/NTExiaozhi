@@ -1,0 +1,2 @@
+PASS
+Three on/off cycles and stop restored the test surface. Ambiguous, ordinary, cloaked and pre-clipped windows skipped.

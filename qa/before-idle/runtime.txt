@@ -1,0 +1,13 @@
+PASS
+Window 288 x 324 physical pixels
+Turns 1
+Duration 2415.2 ms
+Draws including initial idle 145
+Skipped 0 of 144 frames
+Largest step 1
+Cursor locked to tuft at (171, 32). Rapid reversals and damping passed.
+Left drag, off-center grab, release, cancellation and drag during spin passed
+Lift redraws 38. Swing direction, damping and paused turn passed.
+Standing window size and position restored on release.
+Ignored hover, stationary click, transparent area and repeated right clicks
+Final pixels identical to front. No redraw during idle.
