@@ -1,0 +1,4 @@
+file '../clips/01-抱颈扭腰.mp4'
+file '../clips/02-无奈摊手.mp4'
+file '../clips/03-前后交叉步.mp4'
+file '../clips/04-受击后摔.mp4'
