@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>小吱 · 鼠形 03</title>
+<style>
+*{box-sizing:border-box}
+:root{font-family:"Microsoft YaHei UI","PingFang SC",sans-serif;color:#413a51;--berry:#943757;--paper:#faf9fc}
+body{margin:0;background:var(--paper);overflow:hidden}
+main{position:relative;height:100vh;height:100dvh;background:radial-gradient(ellipse at 55% 42%,#fff 5%,#faf7f7 54%,#e5e3f1)}
+canvas{position:absolute;inset:0;width:100%;height:100%;outline:none;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}
+header{position:absolute;left:4%;top:5%;pointer-events:none;user-select:none}
+h1{font-size:clamp(32px,4.4vw,68px);font-weight:800;margin:.12em 0 0;letter-spacing:-.05em}
+.kicker{letter-spacing:.22em;font-size:13px;font-weight:700;color:var(--berry);display:flex;align-items:center;gap:10px}
+.kicker svg{width:26px;height:26px}p{font-size:13px;letter-spacing:.05em;margin:9px 0;color:#756776}
+nav,.controls{display:flex;align-items:center;position:absolute;gap:4px;padding:5px;border-radius:26px;background:rgba(255,255,255,.89);box-shadow:0 6px 22px #4c30401a,0 0 0 1px #6047580b}
+nav{left:50%;transform:translateX(-50%);bottom:5%;white-space:nowrap}
+button{display:inline-grid;place-items:center;font:600 .875rem "Microsoft YaHei UI","PingFang SC",sans-serif;cursor:pointer;color:#5e5163;border:0;background:transparent;border-radius:24px;height:42px;min-width:42px;padding:0 16px}
+button:hover{background:#f3edf2}button:focus-visible,canvas:focus-visible{outline:3px solid #923253;outline-offset:-3px}
+button[aria-pressed=true]{background:#7c3656;color:#fff}
+.controls{right:4%;top:5%;flex-direction:column}.controls button{padding:0}.controls svg{width:20px;height:20px}
+#hint{position:absolute;bottom:5%;left:4%;font-size:12px;color:#67576a;pointer-events:none}
+#err{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);max-width:360px;text-align:center}
+#portrait{font-size:13px}
+@media(max-width:1020px){main[data-close="true"] header{display:none}#hint{display:none}}
+@media(max-width:320px){nav{gap:0}nav button[data-angle]{padding:0 5px;min-width:36px}.kicker{display:none}}
+@media(max-width:890px){#hint{display:none}nav{bottom:3%}header,.controls{top:3%}button{padding:0 11px}}
+@media(max-width:520px){header p{display:none}.kicker{font-size:.7rem}nav button{font-size:.8125rem;min-width:38px;padding:0 8px}.controls{flex-direction:row}.controls button{min-width:38px;height:38px}.controls svg{width:17px}}
+@media(max-height:480px){header p,#hint{display:none}h1{font-size:27px}nav{transform:none;left:2%;flex-direction:column}nav button{height:28px;font-size:12px}}
+@media(prefers-reduced-motion:reduce){button{transition:none}}
+</style></head>
+<body><main><noscript>请在启用 JavaScript 的浏览器中打开模型预览，或使用 GLB 文件。</noscript>
+<canvas id="view" tabindex="0" aria-label="小吱鼠形三维模型。拖动或使用方向键旋转，滚轮、双指或加减键缩放，双击复位。"></canvas>
+<header><div class="kicker"><svg viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="15" cy="15" r="10"/><ellipse cx="15" cy="15" rx="15" ry="4.8" transform="rotate(-24 15 15)"/><path d="M12 9h6m-3 0v12m-3 0h6"/></svg>异环 · 鼠形</div><h1>小吱</h1><p>角色模型　/　03</p></header>
+<div class="controls" role="group" aria-label="视图控制">
+<button id="portrait" type="button" aria-pressed="false" title="切换脸部近景">脸部</button>
+<button id="plus" title="放大" aria-label="放大"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none"><path d="M4 12h16M12 4v16"/></svg></button>
+<button id="minus" title="缩小" aria-label="缩小"><svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2"><path d="M4 12h16"/></svg></button>
+<button id="home" title="复位" aria-label="复位"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M4 10a8 8 0 1 1 1.6 7M4 4v6h6"/></svg></button></div>
+<nav aria-label="预设角度"><button data-angle="0">正面</button><button data-angle="-90">左侧</button><button data-angle="90">右侧</button><button data-angle="180">背面</button><button data-angle="top">俯视</button><button data-angle="iso">斜视</button></nav>
+<p id="hint">拖动旋转　·　滚轮缩放　·　双击复位</p>
+<div id="err" hidden role="alert">当前浏览器无法启动 WebGL 2。请用支持三维显示的浏览器打开，或直接查看 GLB 文件。</div>
+</main>
+<script id="data" type="application/octet-stream">__DATA__</script>
+<script>
+'use strict';
+const $=s=>document.querySelector(s), canvas=$('#view'),gl=canvas.getContext('webgl2',{antialias:true,alpha:true,preserveDrawingBuffer:true});
+if(!gl){$('#err').hidden=false;throw Error('WebGL2 unavailable')}
+const bytes=Uint8Array.from(atob($('#data').textContent),c=>c.charCodeAt(0)),dv=new DataView(bytes.buffer),len=dv.getUint32(12,true),model=JSON.parse(new TextDecoder().decode(bytes.subarray(20,20+len))),start=28+len;
+function accessor(i){
+ const a=model.accessors[i],v=model.bufferViews[a.bufferView],ct={5123:Uint16Array,5125:Uint32Array,5126:Float32Array}[a.componentType];return new ct(bytes.buffer,start+(v.byteOffset||0),a.count*(a.type==='VEC3'?3:1))
+}
+function program(vert,frag){
+ const pr=gl.createProgram();
+ for(let [type,s] of [[gl.VERTEX_SHADER,vert],[gl.FRAGMENT_SHADER,frag]]){
+ const sh=gl.createShader(type);gl.shaderSource(sh,'#version 300 es\nprecision highp float;\n'+s);gl.compileShader(sh);if(!gl.getShaderParameter(sh,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(sh));gl.attachShader(pr,sh)}
+ gl.linkProgram(pr);if(!gl.getProgramParameter(pr,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(pr));return pr
+}
+const vs=`
+layout(location=0) in vec3 p;
+layout(location=1) in vec3 n;
+layout(location=2) in vec3 c;
+layout(location=3) in float m;
+uniform mat3 camera;
+uniform vec2 scale;
+uniform float line;
+uniform float pivot;
+out vec3 N;
+out vec3 C;
+flat out int M;
+void main(){
+ M=int(m+.5);
+ vec3 pos=camera*(p-vec3(0,pivot,0));
+ C=c;
+ N=camera*n;
+ float width=(M==0 || M==1 || M==2 || M==3 || M==6) ? 1.0:0.0;
+ vec2 offset=width*line*N.xy;
+ gl_Position=vec4(scale*(pos.xy+offset),(-pos.z+line*width*.85)*.15,1.0);
+}`;
+const fs=`
+in vec3 N;
+in vec3 C;
+flat in int M;
+uniform float line;
+out vec4 pixel;
+void main(){
+ vec3 n=normalize(N);
+ vec3 base=pow(max(C,vec3(0.0)),vec3(.454545));
+ if(line>0.){pixel=vec4(base*vec3(.53,.44,.52)+vec3(.069,.031,.072),1.);return;}
+ vec3 key=normalize(vec3(-.51,.81,.51));
+ float d=dot(n,key);
+ float t=smoothstep(-.35,.63,d);
+ float lambert=.5+.5*d;
+ float lit=(lambert*.62+t*.38);
+ vec3 shade=mix(vec3(.71,.68,.80),vec3(1.065,1.034,1.028),lit);
+ float edge=pow(1.-max(0.,n.z),3.0);
+ vec3 rim=vec3(1.,.85,.86)*edge*max(0.,dot(n,normalize(vec3(.73,.59,-.32))))*.32;
+ float h=max(dot(n,normalize(key+vec3(0.,0.,1.))),0.);
+ float spec=0.;
+ if(M==1){spec=.082*pow(h,31.)+.038*pow(h,8.);shade=mix(shade,vec3(1.),.06);}
+ if(M==0){shade=mix(shade,vec3(1.),.45);rim*=.41;}
+ if(M==2||M==3)spec=.042*pow(h,11.);
+ if(M==6||M==7)spec=.17*pow(h,40.);
+ if(M==5||M==4||M==8){shade=vec3(1.);rim*=0.;}
+ if(M==8)base=vec3(1.);
+ vec3 col=base*shade+rim+spec*vec3(1.,.924,.862)+max(-n.y,0.)*vec3(.051,.021,.029);
+ pixel=vec4(col,1.);
+}`;
+const pr=program(vs,fs);
+const shadow=program(`
+uniform mat3 camera;uniform vec2 scale;uniform float pivot;out vec2 pt;
+void main(){
+ vec2 v=vec2(gl_VertexID==1?3.:-1.,gl_VertexID==2?3.:-1.);pt=v*3.;
+ vec3 view=camera*vec3(pt.x,-pivot+.003,pt.y);gl_Position=vec4(view.xy*scale,-view.z*.15,1.);
+}`,`
+in vec2 pt;out vec4 pixel;
+void main(){
+ float a=length(pt*vec2(.92,1.22));float b=length((pt+vec2(.0,-.16))*vec2(1.2,2.1));
+ float shade=.16*exp(-a*a*1.2)+.30*exp(-b*b*2.7);
+ pixel=vec4(.255,.135,.287,shade);
+}`);
+let P=[],N=[],C=[],M=[],I=[];
+function unpack(i,origin){
+ const node=model.nodes[i],d=origin.map((x,j)=>x+node.translation[j]);
+ if(node.mesh!==undefined){
+  const prim=model.meshes[node.mesh].primitives[0],{POSITION,NORMAL,COLOR_0}=prim.attributes;
+  const p=accessor(POSITION),n=accessor(NORMAL),c=accessor(COLOR_0),idx=accessor(prim.indices),b=P.length/3;
+  for(let j=0;j<p.length;j++){P.push((p[j]+d[j%3])/.065);N.push(n[j]);C.push(c[j]);if(!(j%3))M.push(prim.material)}
+  for(const k of idx)I.push(k+b);
+ }
+ (node.children||[]).forEach(k=>unpack(k,d));
+}
+unpack(0,[0,0,0]);
+const vao=gl.createVertexArray();gl.bindVertexArray(vao);
+[P,N,C,M].forEach((d,k)=>{const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(d),gl.STATIC_DRAW);gl.enableVertexAttribArray(k);gl.vertexAttribPointer(k,k===3?1:3,gl.FLOAT,false,0,0)});
+gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,new Uint32Array(I),gl.STATIC_DRAW);const count=I.length;P=N=C=M=I=null;
+let portrait=false;
+let yaw=0,pitch=0,zoom=1,preset='',focus=2.04;
+function render(){
+ $('#portrait').setAttribute('aria-pressed',String(portrait));
+ $('main').dataset.close=String(portrait||zoom>1.58);
+ const ratio=Math.min(devicePixelRatio||1,2.5),W=canvas.clientWidth,H=canvas.clientHeight;
+ const w=Math.round(W*ratio),h=Math.round(H*ratio);
+ if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h}
+ gl.viewport(0,0,w,h);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+ let c=Math.cos(yaw),s=Math.sin(yaw),x=Math.cos(pitch),y=Math.sin(pitch);
+ const matrix=[c,-s*y,s*x,0,x,y,-s,-c*y,c*x],mag=zoom*Math.min(H*.178,W*.233);
+ function activate(o){gl.useProgram(o);gl.uniformMatrix3fv(gl.getUniformLocation(o,'camera'),false,matrix);gl.uniform2f(gl.getUniformLocation(o,'scale'),2*mag/W,2*mag/H);gl.uniform1f(gl.getUniformLocation(o,'pivot'),focus)}
+ gl.disable(gl.DEPTH_TEST);gl.disable(gl.CULL_FACE);gl.enable(gl.BLEND);gl.blendFuncSeparate(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA,gl.ONE,gl.ONE_MINUS_SRC_ALPHA);
+ if(pitch>0.001){activate(shadow);gl.bindVertexArray(null);gl.drawArrays(gl.TRIANGLES,0,3)}
+ gl.disable(gl.BLEND);gl.enable(gl.DEPTH_TEST);gl.enable(gl.CULL_FACE);gl.bindVertexArray(vao);activate(pr);
+ const line=gl.getUniformLocation(pr,'line');
+ gl.cullFace(gl.FRONT);gl.uniform1f(line,.0067);gl.drawElements(gl.TRIANGLES,count,gl.UNSIGNED_INT,0);
+ gl.cullFace(gl.BACK);gl.uniform1f(line,0);gl.drawElements(gl.TRIANGLES,count,gl.UNSIGNED_INT,0);
+ for(let b of document.querySelectorAll('nav button'))b.setAttribute('aria-pressed',String(b.dataset.angle===preset));
+}
+function pose(angle='iso'){
+ preset=angle;zoom=portrait?1.87:1;focus=portrait?2.57:2.04;yaw=(angle==='iso'?-24:angle==='top'?0:Number(angle))*Math.PI/180;pitch=angle==='iso'?.129:angle==='top'?1.5707:0;
+ if(angle==='top'&&!portrait)zoom=Math.min(1.14,Math.max(1,canvas.clientWidth/canvas.clientHeight));
+ render()
+}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>pose(b.dataset.angle));
+let scheduled=false;
+function requestView(){if(!scheduled){scheduled=true;requestAnimationFrame(()=>{scheduled=false;render()})}}
+function enlarge(k){zoom=Math.max(.56,Math.min(2.66,zoom*k));focus=portrait?2.57:2.04+Math.min(1,Math.max(0,zoom-1))*.53;requestView()}
+$('#portrait').onclick=()=>{
+ portrait=!portrait;
+ if(preset)pose(preset);
+ else{zoom=portrait?1.87:1;focus=portrait?2.57:2.04;render()}
+};
+function reset(){portrait=false;pose()}
+function orbit(dx,dy){preset='';yaw-=dx;pitch=Math.min(1.5707,Math.max(-1.48,pitch+dy));requestView()}
+$('#plus').onclick=()=>enlarge(1.17);$('#minus').onclick=()=>enlarge(1/1.17);$('#home').onclick=reset;canvas.ondblclick=reset;
+canvas.addEventListener('wheel',e=>{e.preventDefault();enlarge(Math.exp(-e.deltaY*.0012))},{passive:false});
+const pointers=new Map(),distance=()=>{let [a,b]=pointers.values();return Math.max(2,Math.hypot(a.x-b.x,a.y-b.y))};
+canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);pointers.set(e.pointerId,{x:e.clientX,y:e.clientY})};
+canvas.onlostpointercapture=canvas.onpointercancel=canvas.onpointerup=e=>pointers.delete(e.pointerId);
+canvas.onpointermove=e=>{if(!pointers.has(e.pointerId))return;let one=pointers.size===1,d0=one?0:distance(),a=pointers.get(e.pointerId);pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});if(one)orbit((e.clientX-a.x)*.010,(e.clientY-a.y)*.009);else enlarge(distance()/d0)};
+canvas.onkeydown=e=>{
+ const k=e.key;if(k==='Home'||k==='0')reset();else if(k==='+'||k==='=')enlarge(1.12);else if(k==='-')enlarge(.89);
+ else if(k.startsWith('Arrow'))orbit(k==='ArrowLeft'?-.15:k==='ArrowRight'?.15:0,k==='ArrowUp'?.13:k==='ArrowDown'?-.13:0);else return;
+ e.preventDefault()
+};
+window.addEventListener('resize',requestView);pose();
+</script></body></html>

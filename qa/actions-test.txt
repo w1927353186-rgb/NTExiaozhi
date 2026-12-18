@@ -1,0 +1,12 @@
+PASS
+Verified native menu labels in order: 旋转 / 扭腰 / 无奈 / 跳舞 / 吃薯条
+fall (168 frames) complete, front and original position restored
+Single, double, second press held and cancellation passed
+spin (246 frames) complete, front and original position restored
+waist (192 frames) complete, front and original position restored
+shrug (150 frames) complete, front and original position restored
+dance (192 frames) complete, front and original position restored
+snack (276 frames) complete, front and original position restored
+Snack paused for dragging, resumed and switched to another action
+fall (168 frames) complete, front and original position restored
+Menu changes, dismissal, dragging while dancing and double-click interruption passed
