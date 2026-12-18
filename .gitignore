@@ -1,0 +1,30 @@
+# Third-party sources stay on the operator's own device
+/model/references/
+/动作预演/本地参考/
+*.zip
+*.pmx
+*.pmd
+*.vmd
+
+# Local shortcuts, account state and machine-specific output
+*.lnk
+*.sqlite*
+*.db
+*.log
+.env
+.env.*
+*.pem
+*.key
+/qa/live-switch.txt
+/qa/lift-launch.txt
+/qa/shortcuts.txt
+/qa/run-summary.json
+/qa/*-error.txt
+
+# Build environment
+__pycache__/
+*.py[cod]
+node_modules/
+.venv/
+Thumbs.db
+.DS_Store
